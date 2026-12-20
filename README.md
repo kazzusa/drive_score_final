@@ -20,7 +20,7 @@ Amirul Wafi Bin Abdul Hamid:
 I was assigned to develop the core functionalities of the app, mostly the sensor parts, like speed tracking, gyroscope reading, and acceleration detection. I also pushed work on the backend calculations together with Azid to make sure unsafe driving behaviors such as hard braking, harsh acceleration, sharp turns and bumps are caught accurately. On top of that, I did some real life testing to verify if the application really works in actual driving situations, not just in theory.
 
 Muhammad Faris Lukman Bin Mohd Jefri:
-I ve been assigned to help with the overall design and the frontend implementation of the application. I worked in tandem with Azid, to sort of craft the UI, and make sure it stays simple clean, user friendly, and not overwhelming. I also chipped in on getting the design moved into Flutter. After that I focused on debugging and running tests across the application flow, so each screen works correctly, without weird surprises.
+I ve been assigned to help with the overall design and the frontend implementation of the application. I worked in tandem with Azid, to sort of craft the UI, and make sure it stays simple clean, user friendly, and not overwhelming. I also chipped in on getting the design moved into Flutter. After that, I focused on debugging and running tests across the application flow, so each screen works correctly, without weird surprises.
 
 
 ## Project Ideation & Initiation
